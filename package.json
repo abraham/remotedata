@@ -50,7 +50,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/node": "^22.0.0",
+    "@types/node": "^26.6.11",
     "eslint": "^10.2.1",
     "pkg-ok": "^5.0.0",
     "prettier": "3.9.10",
